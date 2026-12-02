@@ -1,0 +1,20 @@
+version: "1.0.1"
+display_name: "供货商挖掘商机"
+display_name_en: "Supplier Opportunity Discovery"
+short_description: "从招中标公告挖掘供货商及合作线索，区分主体角色与历史当前需求，首页快查、按需核验、半年样本分析"
+description: "从招中标公告挖掘供货商及供货合作候选，按原文区分采购人、代理、中标候选、成交供货商和总包，关联已披露品类、地区与项目证据。默认全国近30天第1页；有品类沿用品类，无品类明确不限行业，不以供货商字样代替业务筛选。按需核验主体、供货范围及合作线索；分析默认近6个月并披露样本，不把历史中标当现时需求、可分包或合作意愿。"
+default_prompt: "使用 $supplier-opportunity-discovery 从招中标公告挖掘供货商及合作候选，默认全国近30天第1页，区分历史供货记录与当前采购机会，保留主体角色和证据；分析默认近6个月并说明样本限制。"
+examples_zh:
+- "从江苏近30天水表采购招中标公告中挖掘供货商线索，先展示第1页，区分成交供货商、中标候选与采购人，保留项目来源和待核验项。"
+- "核验我提供的设备中标公告，整理供货商主体、供货品类和金额口径；区分已披露合作机会与待核验线索，不把中标当作正在招分供。"
+- "分析供货商相关招中标记录，未指定时间时默认近6个月，按品类和公告项目证据整理供货商与采购方关联，披露样本覆盖，不推算市场份额或中标率。"
+examples_en:
+- "Discover supplier leads from water-meter tender and award notices in Jiangsu from the past 30 days, starting with page one; separate confirmed suppliers, shortlisted bidders and buyers, with sources and verification gaps."
+- "Check my equipment award notice for supplier identity, supplied products and amount definitions; distinguish disclosed cooperation opportunities from unverified leads without treating an award as an open subcontract."
+- "Analyze supplier-related tender and award records, defaulting to six calendar months when unspecified; group suppliers and buyer links by products and project evidence, disclose sample coverage, and do not infer market share or win rates."
+interface:
+  display_name: "供货商挖掘商机"
+  short_description: "从招中标公告挖掘供货商及合作线索，区分主体角色与历史当前需求，首页快查、按需核验、半年样本分析"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $supplier-opportunity-discovery 从招中标公告挖掘供货商及合作候选，默认全国近30天第1页，区分历史供货记录与当前采购机会，保留主体角色和证据；分析默认近6个月并说明样本限制。"
